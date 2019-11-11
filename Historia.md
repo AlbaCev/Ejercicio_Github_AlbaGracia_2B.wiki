@@ -32,3 +32,6 @@ Entristecida pero llena de determinación, partió sola.
 Puede que su antigua vida entre los Oovi-Kat se haya perdido para siempre, pero Neeko imagina un futuro mágico: una tribu más grande de vastaya, yordles, humanos y cualquier otra criatura que comparta su sueño, todos en armonía. Por lo que a ella respecta, todo el mundo tiene el potencial para encontrar su lugar en la nueva tribu. Ha prometido encontrar esas almas, ganarse su amistad y defender a su sho'ma con su propia vida, si es necesario.
 
 Conocer a Neeko es amarla, y amar a Neeko es ser Neeko.
+
+
+[Inicio](https://github.com/AlbaCev/Ejercicio_Github_AlbaGracia_2B/wiki/Neeko)
