@@ -1,3 +1,6 @@
+![nee](https://cdna.artstation.com/p/assets/images/images/014/542/580/large/daniel-orive-neeko-final-asset-conceptneeko1.jpg?1544425902)
+
+
 Neeko nació en una remota isla del lejano oriente apenas conocida, donde los últimos miembros de una antigua tribu vastaya permanecían aislados del resto del mundo. Eran conocidos como los Oovi-Kat y su linaje podía trazarse generación tras generación hasta los legendarios Vastayashai'rei, los ancestros de todos los vastaya.
 
 Los Oovi-Kat eran seres pacíficos con un potencial sin igual. Su armoniosa sociedad se fundía a la perfección con el reino espiritual, de tal forma que su sho'ma, su esencia espiritual, podía entremezclarse con otros seres solo con estar cerca e, incluso, les permitía mimetizar otras formas físicas. No existían secretos entre los Oovi-Kat, pero pocos eran tan curiosos, fuertes o enérgicos como la joven Neeko.
