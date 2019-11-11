@@ -1,6 +1,9 @@
 * HABILIDADES
 
 
+![h](https://lolstatic-a.akamaihd.net/frontpage/apps/prod/rg-champion-reveal-neeko/fr_FR/b85d977b38b2c511e838a1b03ba51b581ce4f2af/assets/img/content/neeko/collage.jpg)
+
+
 **Pasiva - Encanto innato**
 
 
