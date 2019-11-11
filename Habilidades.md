@@ -86,6 +86,9 @@ Tras prepararse brevemente, Neeko pega un salto en el aire y obtiene un escudo. 
 Tras {{ delayuntilreveal }} s, Neeko pega un salto en el aire. Obtiene un escudo que absorbe {{ baseshield }} de daño (+ {{ shieldmultiplier }} por cada campeón enemigo cercano).Cuando Neeko aterriza, inflige {{ totaldamage }} de daño mágico y aturde a los enemigos cercanos durante {{ ccduration }} s.Esta habilidad puede prepararse en secreto si Neeko está disfrazada.
 
 
+[Inicio](https://github.com/AlbaCev/Ejercicio_Github_AlbaGracia_2B/wiki/Neeko)
+
+
 
 
 
