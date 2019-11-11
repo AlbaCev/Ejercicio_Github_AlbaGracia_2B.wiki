@@ -1,6 +1,10 @@
 **WINTER WONDERLAND NEEKO**
 
 
+| Permanente en la tienda  |   1350 RP
+|---|---
+
+
 
 ![WONDERLAND](https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Neeko_1.jpg)
 
@@ -13,6 +17,12 @@
 **STAR GUARDIAN NEEKO**
 
 
+
+| Permanente en la tienda  |   1350 RP
+|---|---
+
+
+
 ![SG](https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Neeko_10.jpg)
 
 
@@ -21,6 +31,12 @@
 
 
 **STAR GUARDIAN PRESTIGE EDITION**
+
+
+
+| Permanente en la tienda de prestigio  |   2200 puntos de prestigio
+|---|---
+
 
 
 ![SGP](https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Neeko_11.jpg)
